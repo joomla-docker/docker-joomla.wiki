@@ -52,7 +52,7 @@ To run Docker, your machine must have a 64-bit operating system running Windows 
 
 ```YML
 joomla:
-  image: joomla:apache-php7
+  image: joomla:3.6.0-apache-php7
   links:
     - joomladb:mysql
   ports:
